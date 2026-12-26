@@ -1,0 +1,32 @@
+{
+ "params": {
+  "thresh": 0.6,
+  "ring": 40,
+  "limit": 100,
+  "blast": 20
+ },
+ "metrics": {
+  "n": 1,
+  "r1": 1.0,
+  "r5": 1.0,
+  "r10": 1.0,
+  "mrr": 1.0,
+  "abstain": 1.0,
+  "false_abstain": 1.0,
+  "prune": 0.6666666666666667,
+  "lost": 0.0
+ },
+ "detail": {
+  "0a3a3ce7385f": {
+   "rank": 1,
+   "cov": 0.5,
+   "raw": 3,
+   "shipped": 1,
+   "abstained": true,
+   "targets": [
+    "pkg/util.py"
+   ],
+   "request": "normalize_path should accept non-string paths"
+  }
+ }
+}
